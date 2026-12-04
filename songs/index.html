@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ז'3 · השירים שלי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#2430e0;--deep:#141c9c;--card:#fff;--ink:#150f2c;--mute:#5d5878;--y:#ffd23f;--p:#ff3d8b;--g:#25d366;--r:#ff0033;--line:#e4e2ef}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Secular One",Rubik,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit}
+.top{position:relative;overflow:hidden;color:#fff;padding:22px max(5vw,16px) 26px}
+.top svg.conf{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.top>*{position:relative}
+.top h1{font-size:clamp(34px,9vw,54px)}
+.top p{margin:8px 0 0;color:#e6e8ff;font-size:17px;max-width:34em}
+.pol{margin:22px auto 4px;max-width:520px;background:#fff;padding:10px 10px 44px;border-radius:6px;transform:rotate(-2.5deg);box-shadow:0 10px 0 var(--deep);position:relative}
+.pol img{display:block;width:100%;height:auto;border-radius:2px}
+.pol figcaption{position:absolute;bottom:8px;inset-inline:0;text-align:center;font-family:"Secular One";color:var(--ink);font-size:21px}
+.pol::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:28px;margin-left:-55px;background:color-mix(in srgb,var(--y) 85%,transparent);transform:rotate(3deg)}
+main{padding:8px max(5vw,16px) 40px;max-width:640px;margin-inline:auto}
+.card{background:var(--card);border-radius:22px;padding:18px;margin-bottom:14px;box-shadow:0 6px 0 var(--deep)}
+.card h2{font-size:26px;margin-bottom:4px}
+.card h3{font-size:20px;margin-bottom:4px}
+.hint{color:var(--mute);font-size:15px;margin:4px 0 12px}
+.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700;vertical-align:middle;margin-inline-start:6px}
+.tag.must{background:var(--p);color:#fff}
+.tag.opt{background:#eef0ff;color:var(--deep)}
+label{display:block;font-weight:700;margin:14px 0 6px}
+select,input[type=url],input[type=text],textarea{width:100%;font-size:16px;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+select:focus-visible,input:focus-visible,textarea:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.ok{color:#0a7a3a;font-size:14px;font-weight:700;margin-top:4px;min-height:1.4em}
+.bad{color:#c4003b}
+.how{background:#fff7d1;border-radius:14px;padding:10px 14px;font-size:15px;margin-top:10px}
+.how b{white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:16px;padding:14px 20px;min-height:52px;font-weight:700;cursor:pointer;text-decoration:none;background:var(--p);color:#fff;font-size:18px}
+.btn[disabled]{opacity:.4;cursor:default}
+.btn.yt{background:var(--r);color:#fff}
+.btn.y{background:var(--y);color:var(--ink)}
+.btn.ghost{background:#efeef7;color:var(--ink);font-size:16px;min-height:46px}
+.need{font-size:15px;color:var(--mute);margin:10px 0 0;text-align:center}
+.foot{color:#cfd4ff;text-align:center;font-size:14px;padding:0 16px 30px}
+/* admin */
+.prog{height:14px;border-radius:999px;background:#eef0ff;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:var(--p);border-radius:999px}
+.names{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.names span{border-radius:999px;padding:4px 10px;font-size:14px;background:#f1f0f5;color:var(--mute)}
+.names span.in{background:#d9f7e4;color:#06301a;font-weight:500}
+.list{list-style:none;margin:8px 0 0;padding:0}
+.list li{border-top:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.list a{color:var(--deep);font-weight:700;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#toast{position:fixed;inset-inline:16px;bottom:16px;z-index:30;background:var(--ink);color:#fff;border-radius:14px;padding:12px 16px;font-weight:500;display:none}
+#toast.on{display:block}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){.pol{animation:drop .7s cubic-bezier(.2,1.4,.4,1) both}@keyframes drop{from{transform:translateY(-24px) rotate(-8deg);opacity:0}}}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg class="conf" id="conf" aria-hidden="true"></svg>
+  <h1 id="ttl">היי ז'3, הפלייליסט ממשיך!</h1>
+  <p id="sub">שמחתי מאוד להכיר את כולכם, ויש לכם טעם טוב במוזיקה. עכשיו כל אחד מוסיף את השיר האהוב עליו מיוטיוב, ומזה נבנה פלייליסט ביוטיוב לכל הכיתה.</p>
+  <figure class="pol"><img src="photo.jpg" alt="תמונה קבוצתית של כיתה ז'3 במסדרון בית הספר" width="1200" height="900" onerror="this.closest('figure').remove()"><figcaption>ז'3 · חנוכה 2026 🎶</figcaption></figure>
+</header>
+
+<main id="kid">
+  <section class="card">
+    <h2>מי את/ה?</h2>
+    <select id="who" aria-label="השם שלי"></select>
+  </section>
+  <section class="card">
+    <h2>השיר האהוב עליי <span class="tag must">חובה</span></h2>
+    <p class="hint">שיר אחד בלבד. מדביקים כאן את הקישור מיוטיוב.</p>
+    <input type="url" id="fav" inputmode="url" placeholder="https://youtu.be/..." autocomplete="off">
+    <div class="ok" id="favOk"></div>
+    <div class="how">איך מעתיקים קישור? ביוטיוב פותחים את השיר ← <b>שיתוף</b> ← <b>העתקת קישור</b>, וחוזרים לכאן להדביק.</div>
+  </section>
+  <section class="card">
+    <h2>בונוס: שירים לקטגוריות <span class="tag opt">לא חובה</span></h2>
+    <p class="hint">רוצים עוד? אפשר למלא כמה שבא לכם, גם רק אחד.</p>
+    <div id="cats"></div>
+  </section>
+  <section class="card">
+    <h2>שליחה</h2>
+    <p class="hint">שולחים פעם אחת בלבד, ורק בשם שלך. לפני השליחה בודקים שהשם והקישורים נכונים.</p>
+    <button class="btn" type="button" id="send" style="width:100%" disabled>שליחה 🎉</button>
+    <p class="need" id="need">בוחרים שם ומדביקים את השיר האהוב, ואז אפשר לשלוח.</p>
+  </section>
+</main>
+
+<main id="done" hidden>
+  <section class="card" style="text-align:center;padding:34px 20px">
+    <div style="font-size:64px;line-height:1" id="doneE">🎉</div>
+    <h2 id="doneT" style="font-size:clamp(32px,8vw,44px);margin:12px 0 10px"></h2>
+    <div id="doneOk">
+      <p style="font-size:19px;margin:0 0 6px">השירים שלך נכנסו לפלייליסט של ז'3 🎶</p>
+      <p style="font-size:19px;margin:0 0 6px">חג חנוכה שמח! 🕎</p>
+      <p style="font-size:19px;margin:0">נתראה בפעם הבאה עם החידה של השיר של המורה 🤫</p>
+    </div>
+    <p id="doneDup" hidden style="font-size:19px;margin:0">אפשר לשלוח רק פעם אחת. אם לא את/ה שלחת, או שרוצים לשנות שיר, כתבו לגילי בריל.</p>
+    <button class="btn ghost" type="button" id="back" style="margin-top:22px">חזרה לטופס</button>
+  </section>
+</main>
+<main id="admin" hidden>
+  <section class="card">
+    <h2>איסוף השירים</h2>
+    <p class="hint">בגיליון של גוגל מסמנים את השורות (מעמודת הזמן עד הסוף) ← העתקה ← מדביקים כאן. עובד גם עם הודעות וואטסאפ. אפשר להדביק כמה פעמים, ומי ששולח שוב מתעדכן.</p>
+    <textarea id="paste" rows="6" placeholder="מדביקים כאן את ההודעות"></textarea>
+    <div class="row"><button class="btn" type="button" id="addBtn">הוספה</button><span class="ok" id="addOk"></span></div>
+  </section>
+  <section class="card">
+    <h2 id="cnt"></h2>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="hint">ירוק = שלחו. אפור = עוד לא.</p>
+    <div class="names" id="roster"></div>
+  </section>
+  <section class="card">
+    <h2>פלייליסטים ביוטיוב</h2>
+    <p class="hint">כל כפתור פותח ביוטיוב פלייליסט מוכן. ביוטיוב אפשר לשמור אותו ולשתף. יוטיוב מגביל ל-50 שירים בקישור, לכן רשימה ארוכה מתחלקת לכמה חלקים.</p>
+    <div id="pls"></div>
+  </section>
+  <section class="card">
+    <h2>השירים האהובים</h2>
+    <ul class="list" id="favs"></ul>
+  </section>
+  <section class="card" id="catCard"></section>
+  <section class="card">
+    <h3>רשימה לוואטסאפ</h3>
+    <div class="row"><button class="btn y" type="button" id="copyBtn">העתקת הרשימה</button><button class="btn ghost" type="button" id="resetBtn">איפוס האיסוף</button></div>
+  </section>
+</main>
+<div id="toast" role="status"></div>
+<p class="foot">נבנה באהבה עבור ז'3 💜 טעם טוב במוזיקה יש להם 🎶</p>
+
+<script>
+{
+const K=["עילאי מתן אביטל","רני אוחנה","ליה אטלן זרביב","הילה איריס אלבז","ג'ויס אסתר אמסלם","הילה ארונוב","איתן בולוטין","איתן בורהנוב","אמה זהר בניון","גילי בריל","תהל גרנות","הראל מאיר דדון","דניס דימנטמן","דניאלה הניה","טליה טטרואשוילי","מאור טלקר","אביב יאנובר","אדל יעקביאן","הלל כהן","נגה כהן","אנג'ליקה כוסי","יאיר לרדו","אמה מאירי","אילן משה מוזס","אימרי מירה","לורן מתוק","שלי רבקה סבן","ינון סמו","טל אלכס סרגיינקו","אביאל פנטה","משה עמרם פרץ","ליאורה קוגן","אביגיל גקלין שחור","ינאי מאיר שפרנוב"];
+const CATS=[["wk","🌴","שיר לסופ\"ש"],["trip","🎒","שיר לטיולים"],["win","🌧️","שיר ליום חורפי"],["sun","😂","השיר שהכי מצחיק אותי"],["tch","😈","שיר שמעצבן את המורה"]];
+const SCRIPT='https://script.google.com/macros/s/AKfycbwpMF30wDWjuAK_geopVHAQ3eKGke_mmfTY4CDCameGho-NLSx59arJxUToSow3BFxEYw/exec';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ytId=u=>{const m=String(u||'').match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/live\/|\/embed\/)([A-Za-z0-9_-]{11})/);return m?m[1]:''};
+const urlIn=t=>{const m=String(t||'').match(/https?:\/\/\S+/);return m?m[0].replace(/[)\].,]+$/,''):''};
+const ld=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+function toast(t){const o=$('toast');o.textContent=t;o.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>o.classList.remove('on'),5000)}
+
+/* confetti */
+function drawConf(){const s=$('conf');const W=s.clientWidth||400,H=s.clientHeight||300;let r=11;const rnd=()=>(r=r*16807%2147483647)/2147483647;const c=['#ffd23f','#ff3d8b','#25d366','#ffffff'];let o='';for(let i=0;i<46;i++){const x=rnd()*W,y=rnd()*H,a=rnd()*180,w=6+rnd()*9;o+=i%3?`<rect x="${x}" y="${y}" width="${w}" height="${w*.45}" fill="${c[i%4]}" opacity=".5" transform="rotate(${a} ${x} ${y})"/>`:`<circle cx="${x}" cy="${y}" r="${w*.35}" fill="${c[i%4]}" opacity=".45"/>`}s.innerHTML=o}
+const confRO=new ResizeObserver(drawConf);confRO.observe(document.querySelector('.top'));
+
+/* ---------- kid form ---------- */
+const D=Object.assign({who:'',fav:'',c:{}},ld('z3b-draft')||{});
+let sending=false;
+$('who').innerHTML='<option value="">בוחרים את השם שלך</option>'+K.map(n=>`<option ${n===D.who?'selected':''}>${esc(n)}</option>`).join('');
+$('fav').value=D.fav;
+$('cats').innerHTML=CATS.map(([k,e,t])=>`<label for="c-${k}">${e} ${esc(t)}</label><input type="url" id="c-${k}" data-c="${k}" inputmode="url" placeholder="קישור מיוטיוב" autocomplete="off" value="${esc(D.c[k]||'')}"><div class="ok" id="ok-${k}"></div>`).join('');
+function chk(v,el){const u=urlIn(v);el.className='ok';if(!v.trim()){el.textContent='';return false}if(ytId(u)){el.textContent='✓ קישור תקין';return true}el.className='ok bad';el.textContent=u?'זה לא נראה כמו קישור מיוטיוב':'צריך להדביק קישור (מתחיל ב-https)';return false}
+function ready(){return !!D.who&&!!ytId(urlIn(D.fav))}
+function upd(){
+  chk(D.fav,$('favOk'));
+  CATS.forEach(([k])=>chk(D.c[k]||'',$('ok-'+k)));
+  const r=ready();
+  $('send').disabled=!r||sending;
+  $('need').textContent=sending?'שולחים... רגע אחד 🎶':r?'מעולה! עכשיו שולחים 🎉':!D.who?'קודם בוחרים את השם שלך למעלה.':'עכשיו מדביקים קישור מיוטיוב לשיר האהוב.';
+  sv('z3b-draft',D);
+}
+$('kid').addEventListener('input',e=>{const t=e.target;if(t.id==='who')D.who=t.value;else if(t.id==='fav')D.fav=t.value;else if(t.dataset.c)D.c[t.dataset.c]=t.value;upd()});
+$('kid').addEventListener('change',e=>{if(e.target.id==='who'){D.who=e.target.value;upd()}});
+$('send').addEventListener('click',()=>{
+  if(sending||!ready())return;
+  const body={name:D.who,fav:urlIn(D.fav)};CATS.forEach(([k])=>{const u=urlIn(D.c[k]);if(u&&ytId(u))body[k]=u});
+  sending=true;$('send').textContent='שולחים... 🎶';upd();
+  fetch(SCRIPT,{method:'POST',redirect:'follow',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)})
+    .then(r=>r.json())
+    .then(j=>{if(!j||!j.ok)throw new Error((j&&j.error)||'');D.sent=1;D.dup=j.data&&j.data.status==='dup'?1:0;sv('z3b-draft',D);route();scrollTo({top:0})})
+    .catch(()=>toast('השליחה לא הצליחה 😕 בודקים שיש אינטרנט ולוחצים שוב על "שליחה".'))
+    .finally(()=>{sending=false;$('send').textContent='שליחה 🎉';upd()});
+});
+$('back').addEventListener('click',()=>{D.sent=0;D.dup=0;sv('z3b-draft',D);route()});
+upd();
+
+/* ---------- admin ---------- */
+let A=ld('z3b-admin')||{};
+const LBL=[['fav','השיר האהוב'],...CATS.map(([k,e,t])=>[k,t])];
+function parse(text){
+  if(text.includes('\t')){let n=0;const keys=['fav',...CATS.map(c=>c[0])];
+    text.split('\n').forEach(line=>{const c=line.split('\t').map(x=>x.trim());const i=c.findIndex(x=>K.includes(x));if(i<0)return;const e={};keys.forEach((k,j)=>{const u=urlIn(c[i+1+j]);if(u&&ytId(u))e[k]=u});if(e.fav){A[c[i]]=Object.assign(A[c[i]]||{},e);n++}});
+    sv('z3b-admin',A);return n}
+  const parts=text.split(/(?=שם\s*:)/);let n=0;
+  parts.forEach(p=>{
+    const m=p.match(/^שם\s*:\s*(.+)/);if(!m)return;
+    const raw=m[1].trim();const who=K.find(k=>raw.includes(k))||K.find(k=>k.includes(raw.split(/\s+/)[0])&&raw.split(/\s+/).every(w=>k.includes(w)));
+    if(!who)return;
+    const e={};p.split('\n').forEach(line=>{const u=urlIn(line);if(!u||!ytId(u))return;const l=LBL.find(([k,t])=>line.includes(t));if(l)e[l[0]]=u});
+    if(e.fav||Object.keys(e).length){A[who]=Object.assign(A[who]||{},e);n++}
+  });
+  sv('z3b-admin',A);return n;
+}
+function chunks(ids){const o=[];for(let i=0;i<ids.length;i+=50)o.push(ids.slice(i,i+50));return o}
+const plUrl=ids=>'https://www.youtube.com/watch_videos?video_ids='+ids.join(',');
+function plBtns(label,urls){const ids=[...new Set(urls.map(ytId).filter(Boolean))];if(!ids.length)return '';const ch=chunks(ids);return `<p style="margin:12px 0 6px"><b>${esc(label)}</b> · ${ids.length} שירים</p><div class="row" style="margin-top:0">${ch.map((c,i)=>`<a class="btn yt" href="${esc(plUrl(c))}">▶ ${ch.length>1?'חלק '+(i+1):'פתיחה ביוטיוב'}</a>`).join('')}</div>`}
+function renderAdmin(){
+  const done=K.filter(k=>A[k]&&A[k].fav);
+  $('cnt').textContent=`${done.length} מתוך ${K.length} שלחו שיר אהוב`;
+  $('bar').style.width=(done.length/K.length*100)+'%';
+  $('roster').innerHTML=K.map(k=>`<span class="${A[k]&&A[k].fav?'in':''}">${esc(k)}</span>`).join('');
+  const favs=done.map(k=>A[k].fav);
+  const all=[...favs,...CATS.flatMap(([c])=>K.map(k=>A[k]&&A[k][c]).filter(Boolean))];
+  $('pls').innerHTML=(plBtns('השירים האהובים',favs)+CATS.map(([c,e,t])=>plBtns(e+' '+t,K.map(k=>A[k]&&A[k][c]).filter(Boolean))).join('')+plBtns('הכל ביחד',all))||'<p class="hint">עוד אין שירים. מדביקים הודעות למעלה.</p>';
+  $('favs').innerHTML=done.map(k=>`<li><span>${esc(k)}</span><a href="${esc(A[k].fav)}">לשיר ▶</a></li>`).join('')||'<li class="hint">עוד אין</li>';
+  $('catCard').innerHTML='<h2>שירי הקטגוריות</h2>'+CATS.map(([c,e,t])=>{const r=K.filter(k=>A[k]&&A[k][c]);return `<h3 style="margin-top:14px">${e} ${esc(t)} · ${r.length}</h3><ul class="list">${r.map(k=>`<li><span>${esc(k)}</span><a href="${esc(A[k][c])}">לשיר ▶</a></li>`).join('')}</ul>`}).join('');
+}
+$('addBtn').addEventListener('click',()=>{const n=parse($('paste').value);$('addOk').textContent=n?`נוספו/עודכנו ${n} ילדים ✓`:'לא נמצאו הודעות מתאימות';if(n)$('paste').value='';renderAdmin()});
+$('copyBtn').addEventListener('click',()=>{
+  const L=["🎶 הפלייליסט של ז'3 – השירים האהובים 🎶"];const favs=K.filter(k=>A[k]&&A[k].fav);
+  const ids=[...new Set(favs.map(k=>ytId(A[k].fav)))];chunks(ids).forEach((c,i,a)=>L.push((a.length>1?'חלק '+(i+1)+': ':'')+plUrl(c)));
+  L.push('');favs.forEach((k,i)=>L.push(`${i+1}. ${k.split(' ')[0]}`));
+  CATS.forEach(([c,e,t])=>{const u=K.map(k=>A[k]&&A[k][c]).filter(Boolean);const id=[...new Set(u.map(ytId))];if(id.length){L.push('',`${e} ${t}:`);chunks(id).forEach(ch=>L.push(plUrl(ch)))}});
+  L.push('','תשמחו ותרקדו תמיד 💃🕺');
+  const t=L.join('\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('הועתק! מדביקים בקבוצה.')).catch(()=>{$('paste').value=t;$('paste').select();toast('ההעתקה נחסמה. הטקסט בתיבה למעלה, אפשר להעתיק ידנית.')});
+});
+$('resetBtn').addEventListener('click',e=>{const b=e.currentTarget;if(b.dataset.sure){A={};sv('z3b-admin',A);renderAdmin();b.textContent='איפוס האיסוף';delete b.dataset.sure}else{b.dataset.sure='1';b.textContent='בטוחה? לחיצה נוספת מוחקת';setTimeout(()=>{delete b.dataset.sure;b.textContent='איפוס האיסוף'},4000)}});
+
+function route(){const ad=location.hash==='#admin',dn=!ad&&!!D.sent;
+  $('kid').hidden=ad||dn;$('done').hidden=!dn;$('admin').hidden=!ad;
+  if(dn){const f=(D.who.split(' ')[0]||'');$('doneE').textContent=D.dup?'🎶':'🎉';$('doneT').textContent=D.dup?'כבר קיבלנו שירים בשם '+f:'תודה '+f+'!';$('doneOk').hidden=!!D.dup;$('doneDup').hidden=!D.dup}
+  $('ttl').textContent=ad?"איסוף השירים של ז'3":"היי ז'3, הפלייליסט ממשיך!";$('sub').hidden=ad;const p=document.querySelector('.pol');if(p)p.hidden=ad;if(ad)renderAdmin()}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
